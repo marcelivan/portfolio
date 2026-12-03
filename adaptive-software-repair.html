@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A personal synthetic benchmark of adaptive software repair and preservation of unrelated behavior.">
+<title>Adaptive software repair that preserves working behavior | Marcel Rivera-Baillargeon</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="director-case.css">
+<link rel="stylesheet" href="visual-system.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap header-inner">
+<a class="wordmark" href="index.html">Marcel Rivera-Baillargeon</a>
+<nav aria-label="Case navigation"><a href="index.html#work">Selected work</a></nav>
+</div></header>
+<main id="main" class="visual-case">
+<section class="hero wrap case-hero">
+<h1>Adaptive software repair that preserves working behavior</h1>
+<p>Marcel Rivera-Baillargeon · Independent personal project · December 2026</p>
+<p class="hero-intro">In a local synthetic benchmark, the Human-Centered Automation Toolkit repaired six of eight defective scenarios. Elastic execution delivered a 1.60× median speedup over sequential execution across three paired application trials. Both modes produced identical repair candidates, and all three pairs passed the application audit and the checks for unrelated behavior.</p>
+</section>
+<section class="section wrap">
+<h2>How the architecture worked</h2>
+<p class="case-intro">A repair can pass its immediate tests and still break behavior elsewhere. I designed the benchmark to answer three questions separately. Is there enough evidence to accept the candidate? Does it behave correctly on a separate audit set? Do unrelated application capabilities still work?</p>
+<p class="case-intro">For supported integer thresholds, the acceptance check required observed inputs on both sides of each decision boundary in the original and candidate code. Unsupported conditions or gaps in evidence could hold a repair for follow-up. Elastic execution let independent repair work run concurrently while keeping the same acceptance and preservation checks used in sequential execution.</p>
+</section>
+<section class="section wrap">
+<h2>What the benchmark showed</h2>
+<ul>
+<li><strong>Repair coverage.</strong> Six of eight defective scenarios were repaired and passed the separate audit.</li>
+<li><strong>Acceptance quality.</strong> Zero of seven accepted outcomes failed the separate audit. Those seven included six repairs and one scenario that already worked.</li>
+<li><strong>Evidence-based holds.</strong> Two scenarios stayed open for more evidence, including one with an unseen conditional boundary.</li>
+<li><strong>Speed and preservation.</strong> Across three paired application trials, median elapsed time was 1.993 seconds sequentially and 1.243 seconds with elastic execution. All three pairs preserved the declared unrelated capabilities.</li>
+</ul>
+</section>
+<section class="section wrap">
+<h2>Limits</h2>
+<p class="case-intro">The benchmark covered nine synthetic bounded-integer function scenarios and three paired application trials on one development Mac. The audit used a separate test set within the benchmark. Complex or unsupported conditions remained outside the acceptance rule’s coverage. The run used no external AI services and involved no deployment. Production reliability, throughput and cost savings remain unmeasured.</p>
+</section>
+<section class="section wrap">
+<h2>Résumé achievement</h2>
+<p class="case-intro">Designed and benchmarked a local adaptive software repair system that repaired 6 of 8 synthetic defects and achieved a 1.60× median speedup over sequential execution across three paired trials, preserving tested unrelated application behavior in every pair.</p>
+<a class="button primary" href="index.html#work">Back to selected work</a>
+</section>
+</main>
+</body>
+</html>
