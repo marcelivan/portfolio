@@ -1,4 +1,4 @@
-# Marcel Rivera-Baillargeon | Personal Portfolio
+# Marcel Rivera Baillargeon | Personal Portfolio
 
 Public professional portfolio at https://marcelivan.github.io/portfolio/
 
