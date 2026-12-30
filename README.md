@@ -76,6 +76,6 @@ Use one primary connected explanatory visual when architecture is central. Choos
 - Four labels apply across the site: **Demonstrated** (professional experience described from the current résumé, or a personal demonstration with recorded tests), **Qualitative assessment**, **Reference design** and **Unverified outcome**. Labels are always text; color only reinforces them.
 - Professional experience lines describe scope and contribution only. No employer name, metric, program name or internal system detail is published, and revenue impact, forecast accuracy, savings and adoption stay unclaimed.
 - Work cards are numbered in page order and carry one of the labels.
-- The operating cycle is an inline SVG with a visible text list beside it; no diagram library or Mermaid.
+- The operating cycle is an inline SVG with a visible text list beside it; no diagram library.
 - Search metadata: canonical links on every page, Open Graph tags and `Person`/`ProfilePage` structured data on the homepage, and `sitemap.xml`. A `robots.txt` would only work at the domain root, so none is added here.
 - Keep the homepage `<title>` as `Marcel Rivera Baillargeon | Revenue Operations Leadership`; `professional-identity/scripts/verify_sync.py` checks it.
